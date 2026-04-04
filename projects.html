@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reyad | Projects</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Rahat Shahriar Reyad</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="thesis.html">Thesis</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Projects Section -->
+  <section class="projects">
+    <h1 class="projects-heading scroll-reveal">My Projects</h1>
+    <p class="projects-intro scroll-reveal">Here are some featured projects with screenshots and download links.</p>
+
+    <!-- HomeBook Project -->
+    <div class="project-card scroll-reveal">
+      <h3 class="project-title">HomeBook Project</h3>
+      <p class="project-description">
+        A web-based project for managing home expenses and records with a clean UI.
+      </p>
+      <div class="project-links">
+        <a href="https://homebookreyad.netlify.app/" target="_blank">🔗 Live Project</a>
+        <a href="assets/projects/homebook.zip" download>⬇️ Download ZIP</a>
+      </div>
+      <div class="gallery">
+        <img src="assets/projects/homebook1.png" alt="HomeBook Screenshot 1">
+        <img src="assets/projects/homebook2.png" alt="HomeBook Screenshot 2">
+        <img src="assets/projects/homebook3.png" alt="HomeBook Screenshot 3">
+      </div>
+    </div>
+
+    <!-- Rolex Watch Project -->
+    <div class="project-card scroll-reveal">
+      <h3 class="project-title">Rolex Watch</h3>
+      <p class="project-description">
+        A luxury-inspired analog watch interface built with HTML, CSS & JS.
+      </p>
+      <div class="project-links">
+        <a href="watch.html" target="_blank">🔗 Live Project</a>
+        <a href="assets/projects/watch.zip" download>⬇️ Download ZIP</a>
+      </div>
+      <div class="gallery">
+        <img src="assets/projects/watch1.png" alt="Rolex Watch Screenshot">
+      </div>
+    </div>
+
+    <!-- Add more projects below using same structure -->
+    <!--
+    <div class="project-card scroll-reveal">
+      <h3 class="project-title">Project 3</h3>
+      <p class="project-description">Short description...</p>
+      <div class="project-links">
+        <a href="#">🔗 Live Project</a>
+        <a href="#">⬇️ Download ZIP</a>
+      </div>
+      <div class="gallery">
+        <img src="#" alt="">
+      </div>
+    </div>
+    -->
+
+  </section>
+
+  <!-- Lightbox (for fullscreen image view) -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- JS -->
+  <script src="js/projects.js"></script>
+</body>
+</html>

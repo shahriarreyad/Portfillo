@@ -2832,6 +2832,13 @@ a.chip:hover {
   object-position: bottom;
   -webkit-mask-image: linear-gradient(to bottom, #000 86%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 86%, transparent 100%);
+  /* outline that follows the cut-out silhouette */
+  filter:
+    drop-shadow(1.5px 0 0 var(--green))
+    drop-shadow(-1.5px 0 0 var(--green))
+    drop-shadow(0 1.5px 0 var(--green))
+    drop-shadow(0 -1.5px 0 var(--green))
+    drop-shadow(0 0 14px rgba(74, 222, 128, 0.28));
   animation: viewIn 0.8s var(--ease) both;
 }
 .portrait-tag {

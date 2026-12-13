@@ -41,7 +41,7 @@ export const about = {
     {
       title: 'Who I am',
       body:
-        'An AI Developer at Fawz Biz Enterprises and AI/ML Developer at CSE Tech Center, and a final-year Computer Science & Engineering student at Daffodil International University (expected April 2027).',
+        'An AI Developer at Fawz Biz Enterprises and AI/ML Developer at CSE Tech Center, and a final-year Computer Science & Engineering student at Daffodil International University (graduating April 2027).',
     },
     {
       title: 'My journey',
@@ -124,9 +124,9 @@ export const education = [
   {
     degree: 'B.Sc. in Computer Science and Engineering',
     school: 'Daffodil International University',
-    period: 'Expected April 2027',
+    period: 'Graduating April 2027',
     detail: 'Batch 65 · Faculty of Science and Information Technology',
-    score: '3.20',
+    score: '3.30',
     scale: '/ 4.00 CGPA',
   },
   {

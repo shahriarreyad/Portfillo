@@ -138,7 +138,7 @@ export function About() {
           <dl className="facts">
             <div><dt className="mono">Currently</dt><dd>AI Developer · Fawz Biz Enterprises</dd></div>
             <div><dt className="mono">Also</dt><dd>AI/ML Developer · CSE Tech Center</dd></div>
-            <div><dt className="mono">Studying</dt><dd>B.Sc. CSE · DIU · expected 2027</dd></div>
+            <div><dt className="mono">Studying</dt><dd>B.Sc. CSE · DIU · graduating April 2027</dd></div>
             <div><dt className="mono">Based in</dt><dd>{profile.location}</dd></div>
           </dl>
         </aside>

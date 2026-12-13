@@ -1,7 +1,8 @@
 import { useEffect, useRef } from 'react';
 import { Footer, Nav, ToTop } from './components/Layout';
 import { LightboxProvider } from './components/Lightbox';
-import { About, Contact, Education, Experience, Home, NotFound, Skills } from './components/Sections';
+import { About, Contact, Education, Experience, NotFound, Skills } from './components/Sections';
+import { Home } from './components/Home';
 import { Research, isStudy } from './components/Research';
 import { Projects, projectById } from './components/Projects';
 import { Metrics } from './components/Metrics';

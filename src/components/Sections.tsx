@@ -1,10 +1,9 @@
 import { useMemo, useState, type FormEvent, type ReactNode } from 'react';
-import { about, building, education, experience, heroStats, profile, skills } from '../data/profile';
+import { about, education, experience, profile, skills } from '../data/profile';
 import { projects } from '../data/projects';
 import { NAV, sectionById, type SectionId } from '../data/site';
-import { useTypewriter } from '../hooks/useReveal';
 import { Link } from '../lib/router';
-import { ArrowRight, ArrowUpRight, Download } from './Icons';
+import { ArrowRight, ArrowUpRight } from './Icons';
 
 /* ------------------------------------------------------------ Page head */
 export function PageHead({ id, title, desc, aside }: { id: SectionId; title: ReactNode; desc?: ReactNode; aside?: ReactNode }) {
@@ -27,101 +26,6 @@ export function PageHead({ id, title, desc, aside }: { id: SectionId; title: Rea
         </div>
       )}
     </header>
-  );
-}
-
-/* ----------------------------------------------------------------- Home */
-const KEY_SKILLS = ['Python', 'RAG & GraphRAG', 'Hybrid Retrieval', 'LLM Integration', 'U-Net Segmentation', 'Computer Vision', 'Google Earth Engine', 'FastAPI', 'React / Next.js', 'Oracle Database'];
-const STAT_LINKS = ['/research/graphrag', '/research', '/metrics', '/projects/transitsense'];
-
-export function Home() {
-  const typed = useTypewriter(building);
-  return (
-    <div className="home wrap">
-      <div className="home-top">
-        <div className="home-intro">
-          <p className="kicker mono">
-            <span className="status-dot" aria-hidden /> Open to AI/ML roles · {profile.location}
-          </p>
-          <h1 className="home-name" id="page-title" tabIndex={-1}>
-            Rahat Shahriar Reyad<span className="dot">.</span>
-          </h1>
-          <p className="home-roles">{profile.roles.join(' · ')}</p>
-          <p className="home-summary">{profile.summary}</p>
-          <p className="typing" aria-live="off">
-            <span className="muted">currently building → </span>
-            {typed}
-            <span className="caret" aria-hidden />
-          </p>
-          <div className="cta-row">
-            <Link className="btn btn-solid" to="/projects">
-              View projects <ArrowRight size={14} />
-            </Link>
-            <Link className="btn btn-ghost" to="/research">
-              Research
-            </Link>
-            <a className="btn btn-ghost" href={profile.resume} target="_blank" rel="noreferrer">
-              Resume <Download size={14} />
-            </a>
-          </div>
-        </div>
-
-        <aside className="card home-now" aria-label="Current roles">
-          <span className="mono muted">Now</span>
-          <ul>
-            {experience.map((e) => (
-              <li key={e.company}>
-                <b>{e.role}</b>
-                <span>{e.company}</span>
-                <small className="mono">{e.period} · {e.type}</small>
-              </li>
-            ))}
-            <li>
-              <b>B.Sc. in CSE</b>
-              <span>Daffodil International University</span>
-              <small className="mono">{education[0].period}</small>
-            </li>
-          </ul>
-          <div className="home-links">
-            <a href={`mailto:${profile.email}`}>{profile.email}</a>
-            <span>
-              <a href={profile.github} target="_blank" rel="noreferrer">GitHub</a> · <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
-            </span>
-          </div>
-        </aside>
-      </div>
-
-      <div className="home-stats">
-        {heroStats.map((s, i) => (
-          <Link className="home-stat" key={s.label} to={STAT_LINKS[i]}>
-            <b>{s.value}</b>
-            <span>{s.label}</span>
-            <small className="mono">{s.note}</small>
-          </Link>
-        ))}
-      </div>
-
-      <div className="home-skills">
-        <span className="mono muted">Key skills</span>
-        <div className="chips">
-          {KEY_SKILLS.map((k) => (
-            <span className="chip" key={k}>{k}</span>
-          ))}
-        </div>
-        <Link to="/skills" className="text-link">All skills <ArrowRight size={12} /></Link>
-      </div>
-
-      <nav className="home-index" aria-label="Explore sections">
-        {NAV.map((n) => (
-          <Link key={n.id} to={`/${n.id}`} className="index-card">
-            <span className="mono muted">{n.index}</span>
-            <b>{n.label}</b>
-            <span>{n.blurb}</span>
-            <ArrowRight size={14} />
-          </Link>
-        ))}
-      </nav>
-    </div>
   );
 }
 

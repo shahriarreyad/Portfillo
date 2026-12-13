@@ -3,7 +3,7 @@ import { about, building, education, experience, heroStats, profile, skills } fr
 import { projects } from '../data/projects';
 import { useTypewriter } from '../hooks/useReveal';
 import { Link } from '../lib/router';
-import { ArrowRight, ArrowUpRight, Download, GitHubMark } from './Icons';
+import { ArrowRight, Download } from './Icons';
 
 // Landing page: a short overview. Every block links to the full section page.
 
@@ -39,46 +39,61 @@ export function Home() {
   return (
     <div className="home wrap">
       {/* ---------------- Hero */}
-      <section className="hero2" aria-label="Introduction">
-        <div className="hero2-copy">
-          <p className="kicker mono">
-            <span className="status-dot" aria-hidden /> Open to AI/ML roles · {profile.location}
-          </p>
-          <h1 className="home-name" id="page-title" tabIndex={-1}>
-            Rahat Shahriar Reyad<span className="dot">.</span>
-          </h1>
-          <p className="home-roles">{profile.roles.join(' · ')}</p>
-          <p className="home-summary">{profile.summary}</p>
-          <p className="typing" aria-live="off">
-            <span className="muted">currently building → </span>
-            {typed}
-            <span className="caret" aria-hidden />
-          </p>
-          <div className="cta-row">
-            <Link className="btn btn-solid" to="/about">
-              View full profile <ArrowRight size={14} />
-            </Link>
-            <Link className="btn btn-ghost" to="/projects">
-              Explore projects
-            </Link>
-            <Link className="btn btn-ghost" to="/contact">
-              Contact me
-            </Link>
-          </div>
-          <div className="hero2-social mono">
-            <a href={profile.github} target="_blank" rel="noreferrer"><GitHubMark size={12} /> GitHub</a>
-            <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={11} /></a>
-            <a href={`mailto:${profile.email}`}>Email</a>
-            <a href={profile.resume} target="_blank" rel="noreferrer">Resume <Download size={11} /></a>
+      <section className="hero3" aria-label="Introduction">
+        <div className="hero3-meta mono">
+          <span>AI/ML Engineer — Portfolio 2026</span>
+          <span className="hide-sm">NLP · Retrieval · Computer Vision · Remote Sensing</span>
+          <span className="badge tone-live"><span className="pulse" /> Open to opportunities</span>
+        </div>
+        <div className="hero3-body">
+          <nav className="rail" aria-label="Social links">
+            <a href={profile.github} target="_blank" rel="noreferrer">GITHUB</a>
+            <a href={profile.linkedin} target="_blank" rel="noreferrer">LINKEDIN</a>
+            <a href={`mailto:${profile.email}`}>EMAIL</a>
+          </nav>
+
+          <figure className="portrait">
+            <span className="portrait-ring" aria-hidden />
+            <img src="/images/portrait.webp" alt="Rahat Shahriar Reyad" width={709} height={1000} {...{ fetchpriority: "high" }} />
+            <figcaption className="portrait-tag">
+              <span className="mono muted">Based in</span>
+              <b>{profile.location}</b>
+            </figcaption>
+          </figure>
+
+          <div className="hero3-copy">
+            <div className="hero3-intro">
+              <p>
+                I’m an <strong>AI/ML engineer</strong> building retrieval systems that cite their evidence, segmentation models
+                trained on data I collect and label, and the tested backends that ship them.
+              </p>
+              <p className="typing" aria-live="off">
+                <span className="muted">currently building → </span>
+                {typed}
+                <span className="caret" aria-hidden />
+              </p>
+              <div className="cta-row">
+                <Link className="btn btn-solid btn-sm" to="/about">
+                  View full profile <ArrowRight size={13} />
+                </Link>
+                <Link className="btn btn-ghost btn-sm" to="/projects">
+                  Explore projects
+                </Link>
+                <a className="btn btn-ghost btn-sm" href={profile.resume} target="_blank" rel="noreferrer">
+                  Resume <Download size={13} />
+                </a>
+              </div>
+            </div>
+            <div>
+              <h1 className="hero3-name" id="page-title" tabIndex={-1} aria-label="Rahat Shahriar Reyad">
+                <span>Rahat</span>
+                <span>Shahriar</span>
+                <span>Reyad<span className="dot">.</span></span>
+              </h1>
+              <p className="hero3-role">{profile.roles.join(' · ')}</p>
+            </div>
           </div>
         </div>
-        <figure className="hero2-photo">
-          <img src="/images/profile.webp" alt="Rahat Shahriar Reyad" width={720} height={720} fetchPriority="high" />
-          <figcaption>
-            <span className="mono muted">Based in</span>
-            <b>{profile.location}</b>
-          </figcaption>
-        </figure>
       </section>
 
       <div className="home-stats">
